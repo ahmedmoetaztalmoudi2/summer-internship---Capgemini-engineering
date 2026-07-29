@@ -1,0 +1,126 @@
+<testsuites id="" name="" tests="3" failures="3" skipped="0" errors="0" time="35.694151999999995">
+<testsuite name="SCRUM-8.spec.ts" timestamp="2026-07-29T00:35:46.778Z" hostname="chromium" tests="3" failures="3" skipped="0" time="73.509" errors="0">
+<testcase name="Créer un compte utilisateur › Création d&apos;un compte avec un email valide et un mot de passe" classname="SCRUM-8.spec.ts" time="24.414">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\SCRUM-8-Créer-un-compte-ut-915a2-l-valide-et-un-mot-de-passe-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\test-results\SCRUM-8-Créer-un-compte-ut-915a2-l-valide-et-un-mot-de-passe-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(locator).toContainText(expected) failed" type="expect.toContainText">
+<![CDATA[  [chromium] › SCRUM-8.spec.ts:4:9 › Créer un compte utilisateur › Création d'un compte avec un email valide et un mot de passe 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('.alert, body')
+    Expected substring: "Vous êtes maintenant connecté"
+    Error: strict mode violation: locator('.alert, body') resolved to 2 elements:
+        1) <body>…</body> aka locator('body')
+        2) <div role="alert" class="alert alert-danger alert-dismissible fade show">…</div> aka getByText('Nom d\'utilisateur ou mot de')
+
+    Call log:
+      - Expect "toContainText" with timeout 5000ms
+      - waiting for locator('.alert, body')
+
+
+       7 |         await page.fill('input[placeholder="Mot de passe"], input[name="password"], input[name="confirm_password"]', 'test1234');
+       8 |         await page.click('button.btn_full, button[type="submit"], button:has-text("SE CONNECTER")');
+    >  9 |         await expect(await page.locator('.alert, body')).toContainText('Vous êtes maintenant connecté');
+         |                                                          ^
+      10 |     });
+      11 |
+      12 |     test('Création d\'un compte avec un email déjà existant', async ({ page }) => {
+        at C:\Users\ahmed\OneDrive\Desktop\stage cap\jira-ai-test-generator\tests\SCRUM-8.spec.ts:9:58
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\SCRUM-8-Créer-un-compte-ut-915a2-l-valide-et-un-mot-de-passe-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\SCRUM-8-Créer-un-compte-ut-915a2-l-valide-et-un-mot-de-passe-chromium\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="Créer un compte utilisateur › Création d&apos;un compte avec un email déjà existant" classname="SCRUM-8.spec.ts" time="23.54">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\SCRUM-8-Créer-un-compte-ut-21da3-avec-un-email-déjà-existant-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\test-results\SCRUM-8-Créer-un-compte-ut-21da3-avec-un-email-déjà-existant-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(locator).toContainText(expected) failed" type="expect.toContainText">
+<![CDATA[  [chromium] › SCRUM-8.spec.ts:12:9 › Créer un compte utilisateur › Création d'un compte avec un email déjà existant 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('.alert, body')
+    Expected substring: "Un compte existe déjà avec cet email"
+    Error: strict mode violation: locator('.alert, body') resolved to 2 elements:
+        1) <body>…</body> aka locator('body')
+        2) <div role="alert" class="alert alert-danger alert-dismissible fade show">…</div> aka getByText('Nom d\'utilisateur ou mot de')
+
+    Call log:
+      - Expect "toContainText" with timeout 5000ms
+      - waiting for locator('.alert, body')
+
+
+      15 |         await page.fill('input[placeholder="Mot de passe"], input[name="password"], input[name="confirm_password"]', 'test1234');
+      16 |         await page.click('button.btn_full, button[type="submit"], button:has-text("SE CONNECTER")');
+    > 17 |         await expect(await page.locator('.alert, body')).toContainText('Un compte existe déjà avec cet email');
+         |                                                          ^
+      18 |     });
+      19 |
+      20 |     test('Création d\'un compte avec un mot de passe trop court', async ({ page }) => {
+        at C:\Users\ahmed\OneDrive\Desktop\stage cap\jira-ai-test-generator\tests\SCRUM-8.spec.ts:17:58
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\SCRUM-8-Créer-un-compte-ut-21da3-avec-un-email-déjà-existant-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\SCRUM-8-Créer-un-compte-ut-21da3-avec-un-email-déjà-existant-chromium\error-context.md
+]]>
+</failure>
+</testcase>
+<testcase name="Créer un compte utilisateur › Création d&apos;un compte avec un mot de passe trop court" classname="SCRUM-8.spec.ts" time="25.555">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\SCRUM-8-Créer-un-compte-ut-8fa14--un-mot-de-passe-trop-court-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|..\test-results\SCRUM-8-Créer-un-compte-ut-8fa14--un-mot-de-passe-trop-court-chromium\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(locator).toContainText(expected) failed" type="expect.toContainText">
+<![CDATA[  [chromium] › SCRUM-8.spec.ts:20:9 › Créer un compte utilisateur › Création d'un compte avec un mot de passe trop court 
+
+    Error: expect(locator).toContainText(expected) failed
+
+    Locator: locator('.alert, body')
+    Expected substring: "Le mot de passe doit contenir au moins 8 caractères"
+    Error: strict mode violation: locator('.alert, body') resolved to 2 elements:
+        1) <body>…</body> aka locator('body')
+        2) <div role="alert" class="alert alert-danger alert-dismissible fade show">…</div> aka getByText('Nom d\'utilisateur ou mot de')
+
+    Call log:
+      - Expect "toContainText" with timeout 5000ms
+      - waiting for locator('.alert, body')
+
+
+      23 |         await page.fill('input[placeholder="Mot de passe"], input[name="password"], input[name="confirm_password"]', 'test123');
+      24 |         await page.click('button.btn_full, button[type="submit"], button:has-text("SE CONNECTER")');
+    > 25 |         await expect(await page.locator('.alert, body')).toContainText('Le mot de passe doit contenir au moins 8 caractères');
+         |                                                          ^
+      26 |     });
+      27 | });
+        at C:\Users\ahmed\OneDrive\Desktop\stage cap\jira-ai-test-generator\tests\SCRUM-8.spec.ts:25:58
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\SCRUM-8-Créer-un-compte-ut-8fa14--un-mot-de-passe-trop-court-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\SCRUM-8-Créer-un-compte-ut-8fa14--un-mot-de-passe-trop-court-chromium\error-context.md
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>

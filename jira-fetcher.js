@@ -1,4 +1,4 @@
-require('dotenv').config();
+require('dotenv').config({ quiet: true });
 const fetch = require('node-fetch');
 
 /**
@@ -49,6 +49,8 @@ async function jiraFetch(path, options = {}) {
   return res.json();
 }
 
+const { adfToText } = require('./adf-to-text');
+
 /**
  * Converts a raw Jira issue object into our simplified ticket shape.
  */
@@ -56,7 +58,7 @@ function mapIssue(issue) {
   return {
     key: issue.key,
     summary: issue.fields.summary,
-    description: issue.fields.description,
+    description: adfToText(issue.fields.description),
   };
 }
 

@@ -4,7 +4,26 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "fetch:jira": "node jira-fetcher.js",
+    "convert:adf": "node adf-to-text.js",
+    "test:adf": "node adf-to-text.test.js",
+    "test:azure": "node azure-openai-test.js",
+    "test:gherkin": "node gherkin-generator.test.js",
+    "test:ollama": "node ollama-test.js",
+    "test:playwright-gen": "node playwright-generator.test.js",
+    "generate:gherkin": "node gherkin-generator.js",
+    "generate:gherkin:mock": "node gherkin-generator.js --mock",
+    "generate:gherkin:ollama": "node gherkin-generator.js --ollama",
+    "generate:playwright": "node playwright-generator.js",
+    "generate:playwright:mock": "node playwright-generator.js --mock",
+    "generate:playwright:ollama": "node playwright-generator.js --ollama",
+    "pipeline": "node pipeline.js",
+    "pipeline:mock": "node pipeline.js --mock",
+    "pipeline:ollama": "node pipeline.js --ollama",
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "sync:xray": "node xray-integrator.js"
   },
   "keywords": [],
   "author": "",
@@ -12,6 +31,10 @@
   "type": "commonjs",
   "dependencies": {
     "dotenv": "^17.4.2",
-    "node-fetch": "^2.7.0"
+    "node-fetch": "^2.7.0",
+    "openai": "^7.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.62.0"
   }
 }
